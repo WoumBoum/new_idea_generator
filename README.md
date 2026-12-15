@@ -106,3 +106,7 @@ concept tags, short description and isolation scores.
 * One AI model wrote every text. The voids and scores steered it; the wording and coherence are the model's.
 * Regions dominated by adult content were excluded from the void search. About 2% of games have only
   non-English descriptions, which an English embedding model places less reliably.
+
+---
+
+Made by [WoumBoum](https://github.com/WoumBoum), also the creator of [Syllo Edu](https://syllo-edu.app), a PDF reader with a voice AI tutor for studying.
